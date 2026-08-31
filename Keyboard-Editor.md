@@ -12,7 +12,7 @@ When creating or editing a button, you choose a **Button Type**:
 - **Tender** — a payment button (Cash, Check, Credit Card)
 - **App Link**, **Text** — additional button behaviors for less common cases
 
-Every button also has an **Image**, uploaded when you create or edit it and shown on the terminal. When editing a button that already has one, a preview appears next to the upload field along with a **Clear Image** checkbox — check it (without uploading a new file) and save to remove the image, which falls back to that button type's default look. Uploading a new file always replaces the existing image regardless of that checkbox.
+Many product and folder type buttons can also has an **Image**, uploaded when you create or edit it and shown on the terminal. When editing a button that already has one, a preview appears next to the upload field along with a **Clear Image** checkbox — check it (without uploading a new file) and save to remove the image, which falls back to that button type's default look. Uploading a new file always replaces the existing image regardless of that checkbox.
 
 ## Working with folders
 
