@@ -10,7 +10,7 @@ When creating or editing a button, you choose a **Button Type**:
 - **Product** — links to a specific catalog item; search for it by name in the **Search for Item** field
 - **Topping** / **Addon** — links to a specific topping or addon
 - **Tender** — a payment button (Cash, Check, Credit Card)
-- **Multi**, **App Link**, **Text** — additional button behaviors for less common cases
+- **App Link**, **Text** — additional button behaviors for less common cases
 
 Every button also has an **Image**, uploaded when you create or edit it and shown on the terminal.
 
