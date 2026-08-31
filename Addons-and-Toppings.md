@@ -12,9 +12,11 @@ From the **Toppings** or **Addons** tab:
 
 Items can be filtered by department and are paginated like the Products list. Deleting one hides it rather than erasing history tied to past sales.
 
-## Connecting toppings to a product
+## How topping/addon pricing works
 
-Adding a topping/addon to the catalog doesn't by itself make it available on an item. Each product has its own **Enable Toppings** checkbox and **Toppings Price** (see [[Departments and Products]]) — that's what turns on the "would you like to add a topping?" prompt for that specific product, and sets the flat price charged when one is added.
+Both toppings and addons can be added to any product — there's no per-product setup required to make them available. Normally, adding one charges its own price (from the Toppings/Addons catalog) on top of the product's price.
+
+The **Enable Toppings** checkbox and **Toppings Price** on a product (see [[Departments and Products]]) change that, but only for toppings: if a product has Enable Toppings checked, adding *any* topping to that product charges the product's flat **Toppings Price** instead of that topping's own catalog price. Addons aren't affected by this setting — an addon always charges its own price, regardless of a product's Enable Toppings setting.
 
 ## Demo account limits
 
