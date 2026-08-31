@@ -29,7 +29,7 @@ To add a product:
    - **Department** — which category this item belongs to
    - **Price** — what the customer pays
    - **Cost** — your cost, used for profit reporting (not shown to customers)
-3. Optionally check **Enable Toppings** and set a **Toppings Price** — this is a flat additional charge applied whenever a topping is added to this specific item. See [[Addons and Toppings]] for how the toppings themselves are managed.
+3. Toppings and addons can be added to any product without extra setup here — each normally charges its own catalog price on top of this item's price. Optionally check **Enable Toppings** and set a **Toppings Price** to override that: with it checked, adding *any* topping to this item charges this flat price instead of the topping's own price (addons are unaffected). See [[Addons and Toppings]] for details.
 4. Click **Add Item**.
 
 ### Finding products
