@@ -10,4 +10,4 @@ The **Customers** tab is a lightweight directory of your customers — most usef
 
 ## Using customer records
 
-Once saved, a customer record can be pulled up on the terminal to attach to an order, and past orders tied to a customer can be looked up from [[History and Reports|History]] by filtering on that customer.
+Once saved, a customer record can be pulled up on the terminal to attach to an order, and past orders tied to a customer can be looked up from [[History and Reports|History]] for that customer by clicking on the number of orders the customer has.
