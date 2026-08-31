@@ -19,4 +19,4 @@ The **Reports** tab builds summary reports over a date range. Choose a report ty
 
 Every report can be printed directly from the **Print Report** button.
 
-> **Note:** the Terminal and Cashier dropdowns on the Reports page filter screen don't currently narrow these three reports — each report only respects the date range. This is a known limitation, not a bug you're hitting by mistake.
+> **Note:** the Terminal and Cashier dropdowns on the Reports page filter screen don't currently narrow these three reports — each report only respects the date range. This is a known limitation, not a bug you're hitting by mistake. A future update will fix this.
